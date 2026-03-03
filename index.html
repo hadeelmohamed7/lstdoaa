@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday My Queen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ربط ملف التصميم -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>Birthday Queen 🎂</h1>
+</nav>
+
+<section class="hero">
+    <h2>Happy Birthday Doaa 🎉</h2>
+    <p>To the most beautiful soul in my life 💖</p>
+    <div class="birthdate">🎂 Born On: 13.4.2002</div>
+</section>
+
+<section class="slider">
+    <img id="sliderImage" src="DP/IMG_3698.JPG" alt="Slide Image">
+</section>
+
+<div class="slider-buttons">
+    <button onclick="changeSlide(-1)">Previous</button>
+    <button onclick="changeSlide(1)">Next</button>
+</div>
+
+<section class="message">
+    <h2>A Special Message For You 💌</h2>
+    <p>
+        You are my safe place, my happiness, and my forever person.
+        I wish you endless joy, success, love, and dreams that come true.
+        Happy Birthday 💖🎂
+    </p>
+</section>
+
+<section class="video">
+    <h2>Our Memories 🎥</h2>
+    <video controls>
+        <source src="DP/birthday.mp4" type="video/mp4">
+    </video>
+</section>
+
+<footer>
+    Made With Love By Your Bestie 💕
+</footer>
+
+<script>
+const images = [
+    "DP/IMG_3698.JPG",
+    "DP/IMG_3699.JPG",
+    "DP/IMG_3700.JPG",
+    "DP/IMG_3703.JPG",
+    "DP/IMG_3704.JPG",
+    "DP/IMG_3706.JPG",
+    "DP/IMG_3707.JPG"
+];
+
+let currentIndex = 0;
+const sliderImage = document.getElementById("sliderImage");
+
+function changeSlide(direction) {
+    currentIndex += direction;
+
+    if (currentIndex >= images.length) {
+        currentIndex = 0;
+    }
+
+    if (currentIndex < 0) {
+        currentIndex = images.length - 1;
+    }
+
+    sliderImage.src = images[currentIndex];
+}
+</script>
+
+</body>
+</html>
